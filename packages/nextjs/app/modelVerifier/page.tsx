@@ -18,7 +18,7 @@ export default function ModelVerifier() {
   const [contract, setContract] = useState<ethers.Contract | null>(null);
   const [proof, setProof] = useState<any>(null);
 
-  // Replace with your deployed contract address
+  // REPLACED WITH NEW
   const CONTRACT_ADDRESS = "0xda52b25ddB0e3B9CC393b0690Ac62245Ac772527"; // Update with your contract address
   const CONTRACT_ABI = [
     {
